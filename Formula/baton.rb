@@ -5,25 +5,25 @@ class Baton < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/billy-enrizky/baton/releases/download/v0.4.159/baton-aarch64-apple-darwin.tar.gz"
-      sha256 "a81d3f29345f1c66bfb4f3cd015cf0863423581b3371e7093d91511b89d54db8"
+      url "https://github.com/billy-enrizky/baton/releases/download/v0.4.160/baton-aarch64-apple-darwin.tar.gz"
+      sha256 "3d89302b30e90e1d1af1279c8bad64d3ce8fdd3fd7da5f16be7a09781296d934"
     end
 
     on_intel do
-      url "https://github.com/billy-enrizky/baton/releases/download/v0.4.159/baton-x86_64-apple-darwin.tar.gz"
-      sha256 "c6e7b19d5c0eee7542273507d2c7bcc415662c34eae93aaaadbf6e72e1b0ac37"
+      url "https://github.com/billy-enrizky/baton/releases/download/v0.4.160/baton-x86_64-apple-darwin.tar.gz"
+      sha256 "aba93c3a872d65154200af8b471a7a55efce268c42e7538aee977c0c6f374139"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/billy-enrizky/baton/releases/download/v0.4.159/baton-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "28b3affff2a337024a6a70c84c87115a4e3ee034a7738b072b86e33041657dde"
+      url "https://github.com/billy-enrizky/baton/releases/download/v0.4.160/baton-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "79b81073634a9994f1ad4bf1d1d05fefc132939533a35b6201cca00c5ebf685e"
     end
 
     on_intel do
-      url "https://github.com/billy-enrizky/baton/releases/download/v0.4.159/baton-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f6b6d2c7b031a623855f545e354efa0f17d172278259bc23bb4c43ef8fb7fdd1"
+      url "https://github.com/billy-enrizky/baton/releases/download/v0.4.160/baton-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "79eb19f67a7bb86599003cf8f7d67c288ce7740fd31967b53f42d86f8311feac"
     end
   end
 
